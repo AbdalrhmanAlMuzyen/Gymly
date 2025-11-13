@@ -1,6 +1,6 @@
-# 🏋️ Gym Management System
+# 🏋️ Gymly
 
-The **Gym Management System** is a comprehensive and fully-featured application designed to streamline the daily operations of a fitness center. It allows gym administrators to efficiently manage members, subscriptions, attendance, and performance analytics, all within a secure and intuitive system.
+**Gymly** is a comprehensive and fully-featured **Gym Management System** designed to streamline the daily operations of a fitness center. It allows gym administrators to efficiently manage members, subscriptions, attendance, and performance analytics, all within a secure and intuitive system.
 
 ________________________________________________________________________________________________________________
 
